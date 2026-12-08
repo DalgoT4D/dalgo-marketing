@@ -1,0 +1,82 @@
+# Quote Index
+# Append-only. Verbatim only — never paraphrase.
+# Add entries after every customer interview, case study session, or bootcamp.
+# Promote language to controlled vocabulary only after 3+ sources confirm it.
+
+quotes:
+
+  - id: stir-arun-001
+    quote: "Irrespective of the questions that come our way — whether from donors or the government — we're now able to focus much more on building the story, rather than spending time working on the data to build that story."
+    speaker_role: Senior Manager
+    org: STiR Education
+    jtbd_force: pull
+    buyer_stage: consuming
+    pain_layer: strategic
+    desired_outcome: storytelling capacity for funder conversations
+    emotion: confidence
+    narrative_hit: promised-land
+    swipe_tags: [decision-making, storytelling, funder-reporting, hero-case-study, lead-quote]
+    source: STiR Education spreadsheet, Customer Context Drive folder
+
+  - id: stir-naveli-001
+    quote: "Before Dalgo, the process of cleaning, analyzing, and preparing decks for monthly, quarterly, and annual reviews was extremely tedious. It took us at least a week to complete the entire process. Being a lean team, usually just one or two members handled this entire process by themselves."
+    speaker_role: Lead Data Manager, M&E team
+    org: STiR Education
+    jtbd_force: push
+    buyer_stage: struggling-moment
+    pain_layer: surface
+    competitive_alternative: manual consolidation
+    emotion: exhaustion
+    narrative_hit: change
+    swipe_tags: [time-savings, M&E, manual-triad, hero-case-study]
+    source: STiR Education spreadsheet, Customer Context Drive folder
+
+  - id: stir-naveli-002
+    quote: "What used to take a week now takes just an hour to prepare."
+    speaker_role: Lead Data Manager, M&E team
+    org: STiR Education
+    jtbd_force: pull
+    buyer_stage: consuming
+    pain_layer: surface
+    emotion: relief
+    narrative_hit: promised-land
+    swipe_tags: [time-savings, headline-stat, M&E, hero-case-study]
+    source: STiR Education spreadsheet, Customer Context Drive folder
+
+  - id: mad-001
+    quote: "The biggest struggle and hurdle is the idea of data itself — it feels like a mammoth in your head. That mammoth has become much smaller in my head. If I can put it this way, it's a tiny, cute little puppy I can deal with right now, instead of a huge elephant running around."
+    speaker_role: Program team member
+    org: MAD
+    jtbd_force: pull
+    buyer_stage: consuming
+    pain_layer: emotional
+    desired_outcome: data confidence, reduced cognitive load
+    emotion: relief
+    narrative_hit: promised-land
+    swipe_tags: [data-confidence, emotional-benefit, mammoth-metaphor, high-resonance]
+    source: MAD interview/transcript
+
+  - id: inrem-001
+    quote: "We had presented data to a funder, and for me, showing the trend of increase in safe water consumption over time is actually a great success for us. We did not realize it until we actually showed it to the funder, and then it seems that just by that query, we are showing that we are on our path. And likewise, the funder is also aligned on that."
+    speaker_role: Leadership
+    org: INREM
+    jtbd_force: pull
+    buyer_stage: consuming
+    pain_layer: strategic
+    desired_outcome: funder alignment and credibility
+    emotion: surprise, pride
+    narrative_hit: promised-land
+    swipe_tags: [funder-reporting, storytelling, data-confidence, surprise-insight]
+    source: INREM interview/transcript
+
+  - id: bootcamp-anon-001
+    quote: "What we achieved in two days might otherwise have taken six months."
+    speaker_role: M&E/Program team (anonymous)
+    org: Bootcamp NGO
+    jtbd_force: pull
+    buyer_stage: trigger-event
+    pain_layer: surface
+    emotion: surprise
+    narrative_hit: evidence
+    swipe_tags: [bootcamp, time-to-value, advocacy, high-resonance]
+    source: [Sprint participant] doc, Bangalore Sprint notes
