@@ -1,12 +1,16 @@
 # Dalgo — Brand Brain
 
-> Built by Project Tech4Dev. A data insights platform built exclusively for nonprofits.
+> Project Tech4Dev's data initiative. Expert data consulting and an all-in-one data platform, for nonprofits.
 
 ## What Dalgo Is
 
-Dalgo is a **Data Insights Platform for Nonprofits** that helps NGOs make better
-decisions with their data. Customers automate their data chaos, then use those
-dashboards to tell better stories to funders, leadership, and field teams.
+Dalgo is Project Tech4Dev's data initiative. It helps nonprofits organise their data and use it to make better decisions.
+
+Dalgo pairs expert data consulting with an all-in-one platform for managing data and drawing insights from it. The work runs from the foundations up: setting up sound data management practices, bringing scattered data into one place the organisation owns, building the dashboards and reports that leadership acts on, and putting AI to work on that data in a governed, compliant and safe way.
+
+The expertise is grounded in the social sector. Dalgo's consultants bring years of work inside nonprofits and a working knowledge of the tools, frameworks and methods the sector runs on, from M&E frameworks and funder reporting to the collection tools and the warehouse and dashboard layer beneath them.
+
+There are three ways to work with Dalgo: consulting on its own, the platform on its own, or both together.
 
 **The thesis:** Stop wrestling with fragmented spreadsheets and siloed tools.
 Automate your data and build insights that help you make decisions.

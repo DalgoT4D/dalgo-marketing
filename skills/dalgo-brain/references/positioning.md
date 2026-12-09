@@ -8,7 +8,7 @@
 
 **Who it's for:** Mid-to-large nonprofits (budgets 7–10cr and above) that collect data across multiple programs and sources but have no reliable way to consolidate, transform, and act on it. Data-rich, insight-poor.
 
-**What it is:** A data insights platform built exclusively for nonprofits. Dalgo helps nonprofits move missions and achieve impact — with data they can trust, and decisions that follow.
+**What it is:** Dalgo is Project Tech4Dev's data initiative. It helps nonprofits organise their data and use it to make better decisions. Dalgo pairs expert data consulting with an all-in-one platform for managing data and drawing insights from it, from setting up sound data practices to using AI in a governed, compliant and safe way. Dalgo helps nonprofits move missions and achieve impact — with data they can trust, and decisions that follow.
 
 **Why it wins:** Every alternative is built for the private sector and retrofitted for NGOs, or built for one org's needs and unmaintainable over time. Dalgo was built for nonprofits, co-designed with them, priced for them, and run by people who speak M&E, log frames, and funder reporting fluently.
 
@@ -16,6 +16,26 @@
 
 **External problem articulation:**
 > Across the sector, we see the same truth: data funds belief, fuels decisions, and keeps missions moving. But the path from raw data to decision-ready is hard. Data fit for funder reporting, program reviews, and field realities doesn't happen on its own — and for most nonprofits, it falls on small teams already doing everything else. We built Dalgo for exactly that gap. Today, 25+ organisations use Dalgo so that leaders and teams can move from managing data to owning it.
+
+---
+
+## Positioning, December 2026
+
+*The current statement of what Dalgo is. It supersedes the category label "Data Insights Platform for Nonprofits" wherever that still appears. Set down 8 December 2026 by Stuti Nabazza.*
+
+Dalgo is Project Tech4Dev's data initiative. It helps nonprofits organise their data and use it to make better decisions.
+
+Dalgo pairs expert data consulting with an all-in-one platform for managing data and drawing insights from it. The work runs from the foundations up: setting up sound data management practices, bringing scattered data into one place the organisation owns, building the dashboards and reports that leadership acts on, and putting AI to work on that data in a governed, compliant and safe way.
+
+The expertise is grounded in the social sector. Dalgo's consultants bring years of work inside nonprofits and a working knowledge of the tools, frameworks and methods the sector runs on, from M&E frameworks and funder reporting to the collection tools and the warehouse and dashboard layer beneath them.
+
+There are three ways to work with Dalgo: consulting on its own, the platform on its own, or both together.
+
+**What changed, and when.** In July 2026 leadership moved Dalgo from a SaaS-only model to consulting-first: customers needed foundational data help before a platform made sense to them, and the pre-sales work the consultants were already doing was the real offer. The 20 July 2026 team standup set the direction (Dalgo 2.0 is feature-complete; developer time goes to working deeply with individual NGOs; "less of Dalgo and more of forward looking towards end-to-end consulting"). The 27 July website review moved the site toward "data services for nonprofits" with Book a Free Consultation as the lead CTA. The 31 July pricing review split pricing into Consulting, SaaS and Add-ons. By November 2026 the business was described internally as consulting plus SaaS, with three propositions and consulting packages that opened the 1 to 5 crore budget segment.
+
+**What this changes in copy.** Lead with the initiative and the outcome (better decisions), name consulting and platform as equals, and name the sector grounding. The platform's own story (the arc below, the Dalgo 2.0 bridge) is unchanged and still applies whenever the subject is the product.
+
+**Still to align.** The website (titles, header CTAs, the product page headline) and the website audit's ground truth still carry the old label; see `docs/DECISIONS.md` in the repository root.
 
 ---
 
@@ -80,7 +100,7 @@ The vision has not changed. The mechanics have expanded. **Never frame 2.0 as fi
 ## What We Are Not
 
 - **Not a generic BI tool** configured for NGOs. The nonprofit-specific design is not a configuration — it is the product.
-- **Not a custom MIS vendor.** Dalgo is SaaS. Consulting is the onramp that accelerates platform adoption — not an alternative delivery model.
+- **Not a custom MIS vendor.** Dalgo consults on and runs an open-source platform; it does not build one-off systems that only the builder can maintain. Consulting and the platform are each a proposition in their own right, and they are sold together or apart (see "Positioning, December 2026").
 - **Not enterprise SaaS** that scales pricing with usage.
 - **Not a data collection tool.** Avni, Glific, CommCare, SurveyCTO collect. Dalgo makes collected data useful.
 - **Not a replacement for M&E expertise.** Dalgo returns the time M&E teams spent on mechanics, so they can spend it on the judgement calls only they can make.

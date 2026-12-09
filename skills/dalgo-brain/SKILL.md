@@ -16,7 +16,9 @@ version: 2026.10
 
 ## 1. The card
 
-**What Dalgo is:** A data insights platform built only for nonprofits. It consolidates fragmented data, automates reporting and builds the dashboards that drive decisions for funders, leadership and field teams. The NGO is the hero; Dalgo is the guide.
+**What Dalgo is:** Dalgo is Project Tech4Dev's data initiative. It helps nonprofits organise their data and use it to make better decisions. Dalgo pairs expert data consulting with an all-in-one platform for managing data and drawing insights from it, from setting up sound data practices to using AI in a governed, compliant and safe way. The NGO is the hero; Dalgo is the guide.
+
+**Three ways to buy:** consulting on its own, the platform on its own, or both together. Consulting is a proposition in its own right; it is no longer only the onramp to the platform. Full statement and what changed: `references/positioning.md` → "Positioning, December 2026".
 
 **The arc:**
 1. **Automate the Chaos** (M&E and program teams): data sits across SurveyCTO, CommCare, Sheets and more. Dalgo automates the pipeline into one reliable, real-time source of truth.
