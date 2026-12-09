@@ -130,8 +130,4 @@ Clone the repository, run ./install.sh, open Claude Code and ask "What are Dalgo
 
 ## Keeping it current
 
-Edit the skills here and reinstall. After a customer-knowledge run, save the sheet in knowledge/customers/ and add vetted quotes to the quote index. After a data lifecycle session, add its transcript and deck to 0-knowledge. After any skill edit, republish to the claude.ai org and the Drive Marketing Skills folder, so every copy stays one.
-
-## Not in this repo
-
-canva-brand-compliance and concept-note (internal, on Drive only); photos, logos, decks, recordings and reference PDFs (on Drive, indexed in docs/MEDIA.md); the website source (dalgo-portal-code).
+Edit the skills here and reinstall. After a customer-knowledge run, save the sheet in knowledge/customers/ and add vetted quotes to the quote index. After a data lifecycle session, add its transcript and deck to 0-knowledge. 
