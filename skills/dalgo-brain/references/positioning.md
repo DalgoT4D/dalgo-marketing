@@ -21,7 +21,7 @@
 
 ## Positioning, December 2026
 
-*The current statement of what Dalgo is. It supersedes the category label "Data Insights Platform for Nonprofits" wherever that still appears. Set down 8 December 2026 by Stuti Nabazza.*
+*The current statement of what Dalgo is. It supersedes the category label "Data Insights Platform for Nonprofits" wherever that still appears. Set down 8 December 2026 by the Dalgo product marketing lead, from the July to November 2026 leadership calls.*
 
 Dalgo is Project Tech4Dev's data initiative. It helps nonprofits organise their data and use it to make better decisions.
 

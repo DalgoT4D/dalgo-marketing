@@ -25,7 +25,7 @@ Folder ID: `1MYdJ_oLFwaplFexGEvUzissbHJUcHz6J`
 |---|---|---|
 | STiR Education spreadsheet ([Lead Data Manager, STiR Education] + [Senior Manager, STiR Education] transcripts) | `15lrVwt7NZ12Yme7H1vyFq2km_Zto9kLFhi3H0_jhf0M` | Canonical customer-voice anchor |
 | Market Landscaping Exercise | `18z5GLJuW8onK2UZFyo-NymI_qLge6B8jKhAH-IcFjFg` | Pain Point Profiling tab — 15+ NGOs in their own words |
-| Dalgo - Impact Assessment folder | `1pYeGunzKuUBpiTE6pixeWEB4y4Rxq3Q7` | Per-partner impact deep-dives by stakeholder type. **Sits in Stuti's My Drive, not the shared drive; must move before handover** |
+| Impact Assessment folder | `1ejwrxm3gKVrVBjnvXHPrHTOkNhZgiBTJ` | Per-partner impact deep-dives by stakeholder type (ATECF, TAP, Bhumi, STiR). On the shared drive under Dalgo Marketing since 9 Dec 2026; the earlier personal-Drive folder `1pYeGunzKuUBpiTE6pixeWEB4y4Rxq3Q7` is retired |
 
 ---
 
