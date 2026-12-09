@@ -88,9 +88,36 @@ skills/data-lifecycle-intelligence/
 
 **To settle in week one.** The session decks and recordings are spread across three Drive folders today (Data Education, an older Data Education folder from February 2026, and Claude Context / Data Education + Other Webinars). Pick one, and point the skill's source map at it.
 
-## It only works with Drive access
+## Before you install: the access you need
 
-The skills are instructions, not data. The positioning, the customer transcripts, the case study master doc, the session decks and the event tracker live in Google Drive, and the skills read them through the Drive, Docs and Sheets connectors at run time. Before the first real run you need: the Google Drive connector on, signed in with a Tech4Dev account; membership of the Dalgo Marketing shared drive; the Fathom connector and yt-dlp for customer knowledge; the Claude Design template hub for the studio; the event tracker, Luma and GA4 for the automations. Every skill names these by a label and maps the label to the real ID in one config file. No folder IDs appear in this README; docs/CONNECTORS.md says what to ask for.
+The skills are instructions, not data. The positioning, the customer transcripts, the case study master doc, the session decks and the event tracker live in Google Drive, and the skills read them through the Google Drive, Docs and Sheets connectors at run time. A fresh clone with no Drive access can recite the banned words from `CLAUDE.md` and nothing more.
+
+Get these before the first real run, in this order:
+
+1. **A Tech4Dev Google account**, and the Google Drive, Docs and Sheets connectors turned on in Claude (Claude Code or claude.ai) with that account.
+2. **Membership of the Tech4Dev shared drive**, which covers every folder in the table below except the two marked "ask".
+3. **The connectors each skill needs:** Fathom and `yt-dlp` for customer knowledge; the Claude Design template hub for the studio; Luma admin and GA4 viewer access for the automations.
+
+Open each link below and confirm it opens before you install. If one does not, ask the Dalgo marketing lead for access; do not work around it.
+
+| What | Link | Used by | Access |
+|---|---|---|---|
+| Dalgo Marketing (the root folder) | https://drive.google.com/drive/folders/1UOcUKOODgw8Ttj7tJBJqV6u9DJIQVtPb | everything | shared drive |
+| Claude Context (the live brain; the skills call it the Dalgo Brain folder) | https://drive.google.com/drive/folders/1aUeOTmhVYdRW7Csfw0AUUc2EYObV4zNM | dalgo-brain | shared drive |
+| Positioning Context | https://drive.google.com/drive/folders/1Aw9HfhTAgkreTkO-n1ARih1Dl5UGEZG_ | dalgo-brain | shared drive |
+| Customer Context | https://drive.google.com/drive/folders/1MYdJ_oLFwaplFexGEvUzissbHJUcHz6J | dalgo-brain, customer-knowledge, studio | shared drive |
+| Dalgo - Impact Assessment | https://drive.google.com/drive/folders/1pYeGunzKuUBpiTE6pixeWEB4y4Rxq3Q7 | customer-knowledge | **ask**: in a personal My Drive until it moves |
+| Internal sources sheet (raw transcripts, name substitutions) | https://docs.google.com/spreadsheets/d/15JI94aDUjfRApNa2UFYlvnzF3KpnjzYN96ahmKcDHFo | dalgo-brain, customer-knowledge | **ask**: in a personal My Drive until it moves |
+| Case Study Studio | https://drive.google.com/drive/folders/1Baosu8FdJL9E35e-ZSZymXSOQoa07Fdo | studio | shared drive |
+| Case Study Studio › Partners (one folder per partner) | https://drive.google.com/drive/folders/18znsVwkPNaADxe1TXakRQrHpmIjTWMqN | studio | shared drive |
+| Case Study Studio › Drafts & Reviews | https://drive.google.com/drive/folders/1wlqaJXEG40x0EvTwBtbp7mLD6XR3IKw0 | studio, comment sweep | shared drive |
+| Dalgo Case Studies - Master Doc - Nov 2026 | https://docs.google.com/document/d/1mGGmZDGq_1Ha68jwU0ah-mJGi9swyidDOQ5TMT8NLD0 | studio, comment sweep | shared drive |
+| Claude Design: Dalgo case study template hub | https://claude.ai/artifact/CPZvutKA7w8sTMNVXAxMwg | studio | claude.ai artifact, shared by its owner |
+| Data Education (session decks, recordings, the five published PDFs) | https://drive.google.com/drive/folders/1_oi_MDVdJ2UGj8tL6DTX9-T2r0_Dk3rm | data-lifecycle-intelligence | shared drive |
+| Marketing Skills (the published copy of every skill) | https://drive.google.com/drive/folders/1w1Ut2hAJR5lpqQJphhdKr0g1P26iZD9T | the maintainer | shared drive |
+| Offline Event Tracker (sheet) | https://docs.google.com/spreadsheets/d/19yq6cGKammkmq75Dhfw9uE8eaKT2NB3AoDZHs0J15fk | Luma sync automation | shared drive |
+
+Every skill names these by a label (for example MATERIAL_ROOT, MASTER_DOC, STUDIO_DRIVE) and maps the label to the real link in one config file inside the skill. If a folder moves, change the config file and this table, and nothing else.
 
 ## Drive, in one picture
 
