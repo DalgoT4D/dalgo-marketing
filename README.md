@@ -115,9 +115,10 @@ Open each link below and confirm it opens before you install. If one does not, a
 | Claude Design: Dalgo case study template hub | https://claude.ai/artifact/CPZvutKA7w8sTMNVXAxMwg | studio | claude.ai artifact; the one link still tied to a single account (decision 9 in docs/DECISIONS.md) |
 | Data Education (session decks, recordings, the five published PDFs) | https://drive.google.com/drive/folders/1_oi_MDVdJ2UGj8tL6DTX9-T2r0_Dk3rm | data-lifecycle-intelligence | shared drive |
 | Marketing Skills (the published copy of every skill) | https://drive.google.com/drive/folders/1w1Ut2hAJR5lpqQJphhdKr0g1P26iZD9T | the maintainer | shared drive |
-| Offline Event Tracker (sheet) | https://docs.google.com/spreadsheets/d/19yq6cGKammkmq75Dhfw9uE8eaKT2NB3AoDZHs0J15fk | Luma sync automation | shared drive |
 
 Every skill names these by a label (for example MATERIAL_ROOT, MASTER_DOC, STUDIO_DRIVE) and maps the label to the real link in one config file inside the skill. If a folder moves, change the config file and this table, and nothing else.
+
+Two things are deliberately not linked here because they hold personal data: the Offline Event Tracker sheet (event registrants) and the GA4 property. The runbooks in `automations/` name them by label only; the person who recreates an automation gets the real link from the shared drive's manager.
 
 ## Drive, in one picture
 
