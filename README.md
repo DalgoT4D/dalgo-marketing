@@ -1,4 +1,4 @@
-# Dalgo Marketing Brain
+# Dalgo Marketing
 
 Dalgo is a data insights platform for nonprofits, built by Project Tech4Dev. This repository is how Dalgo's marketing runs with Claude. It does three things. It **automates** the marketing work that used to be done by hand: event registrations into trackers, analytics readouts, review comments folded back into rules. It **produces content** in one consistent voice with verified numbers: copy, case studies, data education assets, website checks. And it **consolidates knowledge** about Dalgo's customers and positioning, so that nobody has to rebuild context from scattered Drive folders.
 
