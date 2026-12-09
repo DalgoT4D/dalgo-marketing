@@ -11,6 +11,7 @@ Open content and setup decisions for the handover. One row per decision. A row i
 | 5 | Editorial brochure kit | Keep in the repo / move to Drive with the brand kit | Marketing | 12 Dec 2026 | | |
 | 6 | Drive home for session decks and recordings | Data Education / the Feb 2026 Data Education folder / Claude Context > Data Education + Other Webinars | Marketing | Week 1 | | |
 | 7 | Bhumi volunteer count | 130,000 (deck) / 125,000 (Bhumi, Sep 2026) | Marketing, confirm with Bhumi | Week 1 | | |
+| 9 | Re-home the Claude Design case study template hub | Export the hub's templates into the studio skill (`references/design/`) and Drive, so the studio no longer depends on one claude.ai account / keep the artifact and share it to the successor's account | Marketing | 19 Dec 2026 | | |
 | 8 | Which Meera is canonical | Implementer across 3 districts (earlier deck) / portfolio owner across 30 programmes (31 Oct 2026 funder edition) | Marketing | Week 1 | | |
 
 Once decisions 2 and 3 are closed, write the answer into all three places: `CLAUDE.md`, `skills/dalgo-brain/SKILL.md` and `references/positioning.md`, and the website audit's `references/ground-truth.md`.
