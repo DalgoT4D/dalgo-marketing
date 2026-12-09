@@ -95,10 +95,10 @@ The skills are instructions, not data. The positioning, the customer transcripts
 Get these before the first real run, in this order:
 
 1. **A Tech4Dev Google account**, and the Google Drive, Docs and Sheets connectors turned on in Claude (Claude Code or claude.ai) with that account.
-2. **Membership of the Tech4Dev shared drive**, which covers every folder in the table below except the two marked "ask".
+2. **Membership of the Tech4Dev shared drive.** It covers every Drive link in the table below; nothing depends on any one person's account.
 3. **The connectors each skill needs:** Fathom and `yt-dlp` for customer knowledge; the Claude Design template hub for the studio; Luma admin and GA4 viewer access for the automations.
 
-Open each link below and confirm it opens before you install. If one does not, ask the Dalgo marketing lead for access; do not work around it.
+Open each link below and confirm it opens before you install. If one does not, ask a manager of the Tech4Dev shared drive to add you; do not work around it.
 
 | What | Link | Used by | Access |
 |---|---|---|---|
@@ -106,13 +106,13 @@ Open each link below and confirm it opens before you install. If one does not, a
 | Claude Context (the live brain; the skills call it the Dalgo Brain folder) | https://drive.google.com/drive/folders/1aUeOTmhVYdRW7Csfw0AUUc2EYObV4zNM | dalgo-brain | shared drive |
 | Positioning Context | https://drive.google.com/drive/folders/1Aw9HfhTAgkreTkO-n1ARih1Dl5UGEZG_ | dalgo-brain | shared drive |
 | Customer Context | https://drive.google.com/drive/folders/1MYdJ_oLFwaplFexGEvUzissbHJUcHz6J | dalgo-brain, customer-knowledge, studio | shared drive |
-| Dalgo - Impact Assessment | https://drive.google.com/drive/folders/1pYeGunzKuUBpiTE6pixeWEB4y4Rxq3Q7 | customer-knowledge | **ask**: in a personal My Drive until it moves |
-| Internal sources sheet (raw transcripts, name substitutions) | https://docs.google.com/spreadsheets/d/15JI94aDUjfRApNa2UFYlvnzF3KpnjzYN96ahmKcDHFo | dalgo-brain, customer-knowledge | **ask**: in a personal My Drive until it moves |
+| Impact Assessment (per-partner impact sheets) | https://drive.google.com/drive/folders/1ejwrxm3gKVrVBjnvXHPrHTOkNhZgiBTJ | customer-knowledge | shared drive |
+| Internal sources sheet (raw transcripts, name substitutions; Tech4Dev only) | https://docs.google.com/spreadsheets/d/15JI94aDUjfRApNa2UFYlvnzF3KpnjzYN96ahmKcDHFo | dalgo-brain, customer-knowledge | shared drive |
 | Case Study Studio | https://drive.google.com/drive/folders/1Baosu8FdJL9E35e-ZSZymXSOQoa07Fdo | studio | shared drive |
 | Case Study Studio › Partners (one folder per partner) | https://drive.google.com/drive/folders/18znsVwkPNaADxe1TXakRQrHpmIjTWMqN | studio | shared drive |
 | Case Study Studio › Drafts & Reviews | https://drive.google.com/drive/folders/1wlqaJXEG40x0EvTwBtbp7mLD6XR3IKw0 | studio, comment sweep | shared drive |
 | Dalgo Case Studies - Master Doc - Nov 2026 | https://docs.google.com/document/d/1mGGmZDGq_1Ha68jwU0ah-mJGi9swyidDOQ5TMT8NLD0 | studio, comment sweep | shared drive |
-| Claude Design: Dalgo case study template hub | https://claude.ai/artifact/CPZvutKA7w8sTMNVXAxMwg | studio | claude.ai artifact, shared by its owner |
+| Claude Design: Dalgo case study template hub | https://claude.ai/artifact/CPZvutKA7w8sTMNVXAxMwg | studio | claude.ai artifact; the one link still tied to a single account (decision 9 in docs/DECISIONS.md) |
 | Data Education (session decks, recordings, the five published PDFs) | https://drive.google.com/drive/folders/1_oi_MDVdJ2UGj8tL6DTX9-T2r0_Dk3rm | data-lifecycle-intelligence | shared drive |
 | Marketing Skills (the published copy of every skill) | https://drive.google.com/drive/folders/1w1Ut2hAJR5lpqQJphhdKr0g1P26iZD9T | the maintainer | shared drive |
 | Offline Event Tracker (sheet) | https://docs.google.com/spreadsheets/d/19yq6cGKammkmq75Dhfw9uE8eaKT2NB3AoDZHs0J15fk | Luma sync automation | shared drive |
@@ -121,7 +121,7 @@ Every skill names these by a label (for example MATERIAL_ROOT, MASTER_DOC, STUDI
 
 ## Drive, in one picture
 
-Everything is under one folder on the Tech4Dev shared drive, Dalgo Marketing. The repo reads five places inside it: Claude Context (the live brain: positioning and customer context), Case Study Studio (partners, the master doc, the guide), Data Education (session decks and recordings), Impact Assessment, and Marketing Skills (the published copy of every skill). One sheet sits outside it, the Internal sources sheet, which holds raw transcripts. Everything else in the folder is media and working files that no skill reads.
+Everything is under one folder on the Tech4Dev shared drive, Dalgo Marketing. The repo reads six places inside it: Claude Context (the live brain: positioning and customer context), Case Study Studio (partners, the master doc, the guide), Data Education (session decks and recordings), Impact Assessment, Marketing Skills (the published copy of every skill), and the Internal sources sheet, which holds raw transcripts and is for Tech4Dev staff only. Everything else in the folder is media and working files that no skill reads.
 
 ## Install and first run
 
